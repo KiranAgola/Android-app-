@@ -1,0 +1,6 @@
+{
+  "name": "SecureSpace",
+  "description": "Secure secret offline messaging disguised as a fully functional calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
